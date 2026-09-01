@@ -354,6 +354,28 @@
             <onclick>Skin.ToggleSetting(Furniture.DisableStudio)</onclick>
             <visible>!Skin.HasSetting(Furniture.EnableClock)</visible>
         </include>
+        <include content="Settings_Button" description="Media flags">
+            <param name="dialog">false</param>
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">011</param>
+            <param name="control">radiobutton</param>
+            <label>$LOCALIZE[31207]</label>
+            <selected>Skin.HasSetting(Footer.EnableCodecs)</selected>
+            <onclick>Skin.ToggleSetting(Footer.EnableCodecs)</onclick>
+            <visible>!Skin.HasSetting(Furniture.EnableClock)</visible>
+        </include>
+        <include content="Settings_Button" description="Monochrome media flags">
+            <param name="dialog">false</param>
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">012</param>
+            <param name="control">radiobutton</param>
+            <label>$LOCALIZE[31458]</label>
+            <selected>Skin.HasSetting(Footer.MonochromeCodecs)</selected>
+            <onclick>Skin.ToggleSetting(Footer.MonochromeCodecs)</onclick>
+            <visible>!Skin.HasSetting(Furniture.EnableClock) + Skin.HasSetting(Footer.EnableCodecs)</visible>
+        </include>
         <include content="Settings_Button" description="Now Playing">
             <param name="dialog">false</param>
             <param name="window">skinsettings</param>
