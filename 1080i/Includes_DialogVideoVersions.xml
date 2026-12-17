@@ -15,37 +15,33 @@
             <control type="group">
                 <visible>$PARAM[visible]</visible>
                 <include>Animation_SlideIn_Dialog</include>
-                <control type="grouplist">
-                    <visible>Skin.HasSetting(Filename.DialogSelect)</visible>
-                    <height>80</height>
-                    <centerbottom>80</centerbottom>
-                    <orientation>horizontal</orientation>
+                <control type="label">
+                    <visible>Skin.HasSetting(Filename.DialogSelect) + !Skin.HasSetting(HidePath.DialogSelect)</visible>
+                    <left>view_pad</left>
+                    <right>view_pad</right>
+                    <bottom>44</bottom>
+                    <height>32</height>
                     <align>center</align>
-                    <itemgap>10</itemgap>
-                    <control type="label">
-                        <left>-12</left>
-                        <aligny>center</aligny>
-                        <label>$INFO[Container($PARAM[id]).ListItem.Path]</label>
-                        <textcolor>main_fg_70</textcolor>
-                        <font>font_tiny</font>
-                        <width>auto</width>
-                    </control>
+                    <aligny>center</aligny>
+                    <label>$INFO[Container($PARAM[id]).ListItem.Path]</label>
+                    <textcolor>main_fg_90</textcolor>
+                    <shadowcolor>shadow_full</shadowcolor>
+                    <font>font_tiny</font>
+                    <scroll>true</scroll>
                 </control>
-                <control type="grouplist">
+                <control type="label">
                     <visible>Skin.HasSetting(Filename.DialogSelect)</visible>
-                    <height>80</height>
-                    <centerbottom>50</centerbottom>
-                    <orientation>horizontal</orientation>
+                    <left>view_pad</left>
+                    <right>view_pad</right>
+                    <bottom>12</bottom>
+                    <height>32</height>
                     <align>center</align>
-                    <itemgap>10</itemgap>
-                    <control type="label">
-                        <left>-12</left>
-                        <aligny>center</aligny>
-                        <label>$INFO[Container($PARAM[id]).ListItem.FileName]</label>
-                        <textcolor>main_fg_70</textcolor>
-                        <font>font_tiny</font>
-                        <width>auto</width>
-                    </control>
+                    <aligny>center</aligny>
+                    <label>$INFO[Container($PARAM[id]).ListItem.FileName]</label>
+                    <textcolor>main_fg_90</textcolor>
+                    <shadowcolor>shadow_full</shadowcolor>
+                    <font>font_tiny</font>
+                    <scroll>true</scroll>
                 </control>
                 <control type="group">
                     <include>Dimension_DialogVersionSelect</include>

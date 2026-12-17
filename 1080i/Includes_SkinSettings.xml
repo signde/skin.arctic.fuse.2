@@ -721,6 +721,43 @@
             <selected>!Skin.HasSetting(CustomRating.TVShows.DisablePremiereStatus) | Skin.HasSetting(CustomRating.Movies.EnablePremiereStatus)</selected>
         </include>
 
+        <include content="Settings_Label" description="Versions">
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">009</param>
+            <label>$LOCALIZE[40000]</label>
+        </include>
+        <include content="Settings_Button">
+            <param name="dialog">false</param>
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">010</param>
+            <param name="control">radiobutton</param>
+            <label>$LOCALIZE[31981]</label>
+            <selected>Skin.HasSetting(Filename.DialogSelect)</selected>
+            <onclick>Skin.ToggleSetting(Filename.DialogSelect)</onclick>
+        </include>
+        <include content="Settings_Button">
+            <param name="dialog">false</param>
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">011</param>
+            <param name="control">radiobutton</param>
+            <label>$LOCALIZE[31989]</label>
+            <selected>!Skin.HasSetting(HidePath.DialogSelect)</selected>
+            <onclick>Skin.ToggleSetting(HidePath.DialogSelect)</onclick>
+            <visible>Skin.HasSetting(Filename.DialogSelect)</visible>
+        </include>
+        <include content="Settings_Button">
+            <param name="dialog">false</param>
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">012</param>
+            <param name="control">radiobutton</param>
+            <label>$LOCALIZE[31886]</label>
+            <selected>Skin.HasSetting(Path.DialogRefresh)</selected>
+            <onclick>Skin.ToggleSetting(Path.DialogRefresh)</onclick>
+        </include>
     </include>
 
     <!-- Other -->

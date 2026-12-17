@@ -3185,8 +3185,16 @@ msgctxt "#31980"
 msgid "Optional"
 msgstr ""
 
+msgctxt "#31886"
+msgid "Show full file path when highlighting Refresh"
+msgstr ""
+
+msgctxt "#31989"
+msgid "- Show path"
+msgstr ""
+
 msgctxt "#31981"
-msgid "Show file name and path in the version selection"
+msgid "Show file name in the version selection"
 msgstr ""
 
 msgctxt "#31982"

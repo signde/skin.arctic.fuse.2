@@ -102,5 +102,19 @@
         </include>
 
 
+        <control type="label">
+            <visible>Skin.HasSetting(Path.DialogRefresh) + String.IsEqual(ListItem.DBType,movie) + Control.HasFocus(4006)</visible>
+            <left>view_pad</left>
+            <right>view_pad</right>
+            <bottom>133</bottom>
+            <height>32</height>
+            <align>left</align>
+            <aligny>center</aligny>
+            <label>$INFO[ListItem.FileNameAndPath]</label>
+            <textcolor>main_fg_90</textcolor>
+            <shadowcolor>shadow_full</shadowcolor>
+            <font>font_tiny</font>
+            <scroll>true</scroll>
+        </control>
     </controls>
 </window>
